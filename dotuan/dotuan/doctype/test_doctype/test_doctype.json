@@ -6,7 +6,8 @@
  "engine": "InnoDB",
  "field_order": [
   "tets_column",
-  "test_1"
+  "test_1",
+  "test\u01b0_\u01b0"
  ],
  "fields": [
   {
@@ -18,12 +19,17 @@
    "fieldname": "test_1",
    "fieldtype": "Barcode",
    "label": "test 1"
+  },
+  {
+   "fieldname": "test\u01b0_\u01b0",
+   "fieldtype": "Attach",
+   "label": "test\u01b0 \u01b0"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-19 22:31:44.525799",
+ "modified": "2025-08-19 22:36:54.484690",
  "modified_by": "Administrator",
  "module": "dotuan",
  "name": "test doctype",
