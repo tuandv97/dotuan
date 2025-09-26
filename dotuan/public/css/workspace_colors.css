@@ -1,0 +1,14 @@
+/* Dùng biến để tô sidebar + tiêu đề workspace */
+:root { --ws-sidebar-bg: #1f2937; --ws-sidebar-fg: #ffffff; --ws-hover-bg: rgba(255,255,255,.08); }
+
+.layout-side-section,
+.desk-sidebar,
+.workspace-sidebar { background: var(--ws-sidebar-bg) !important; color: var(--ws-sidebar-fg) !important; }
+
+.layout-side-section a,
+.desk-sidebar a,
+.workspace-sidebar a { color: var(--ws-sidebar-fg) !important; }
+
+.layout-side-section .sidebar-item a:hover,
+.desk-sidebar .standard-sidebar-item:hover,
+.workspace-sidebar .standard-sidebar-item:hover { background: var(--ws-hover-bg) !important; }
